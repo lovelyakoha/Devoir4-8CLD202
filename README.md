@@ -47,6 +47,7 @@ Assurez-vous que Docker Desktop est démarré et que le moteur Linux est actif.
 
 
 cd Devoir4.AppHost
+
 dotnet run
 
 
@@ -66,6 +67,7 @@ L'émulateur Event Hubs peut parfois s'arrêter avant que son storage soit prêt
 
 
 docker ps -a | findstr eventhubs
+
 docker restart [NOM_DU_CONTENEUR_EVENTHUBS]
 
 
@@ -93,6 +95,7 @@ Pour le worker de modération de contenu (Worker.Content), si vous souhaitez uti
 
 cd Devoir4.AppHost
 dotnet user-secrets set "Parameters:ContentSafetyEndpoint" "<votre-endpoint>"
+
 dotnet user-secrets set "Parameters:ContentSafetyApiKey" "<votre-clé-api>"
 
 
