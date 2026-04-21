@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<Sdk Name="Aspire.AppHost.Sdk" Version="13.2.2" />
+	<PropertyGroup>
+		<OutputType>Exe</OutputType>
+		<TargetFramework>net10.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<IsAspireHost>true</IsAspireHost>
+		<UserSecretsId>07a0849d-6489-48cc-90e2-87a0e35880ca</UserSecretsId>
+	</PropertyGroup>
+	<ItemGroup>
+		<ProjectReference Include="..\Devoir4.ApiService\Devoir4.ApiService.csproj" />
+		<ProjectReference Include="..\Devoir4.Web\Devoir4.Web.csproj" />
+		<ProjectReference Include="..\Worker.Image\Worker.Image.csproj" />
+		<ProjectReference Include="..\Worker.Content\Worker.Content.csproj" />
+		<ProjectReference Include="..\Worker.CosmosSync\Worker.CosmosSync.csproj" />
+	</ItemGroup>
+	<ItemGroup>
+		<PackageReference Include="Aspire.Hosting.Azure.CosmosDB" Version="13.2.2" />
+		<PackageReference Include="Aspire.Hosting.Azure.EventHubs" Version="13.2.2" />
+		<PackageReference Include="Aspire.Hosting.Azure.ServiceBus" Version="13.2.2" />
+		<PackageReference Include="Aspire.Hosting.Azure.Storage" Version="13.2.2" />
+	</ItemGroup>
+</Project>
